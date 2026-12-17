@@ -1,5 +1,5 @@
 
-<img src="./Naimur_Banner.jpeg" width="100%" alt="Naimur Rahman" style="border-radius: 20px;">
+<img src="./Naimur_Banner_v2.jpg" width="100%" alt="Naimur Rahman" style="border-radius: 20px;">
 
 
 <h1 align="center">Hi 👋, I'm Naimur Rahman</h1>
