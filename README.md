@@ -16,10 +16,12 @@
     <a href="https://github.com/Naimur131251" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
-    <a href="https://www.npmjs.com/package/niconhub" target="_blank">
-      <img src="https://img.shields.io/badge/npm-niconhub-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+    <a href="https://www.facebook.com/Naimur.Rahman.456" target="_blank">
+      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=Naimur131251&style=for-the-badge&color=0F2547&label=Profile+Views" alt="Profile Views" />
+    <a href="mailto:naimur131251@gmail.com">
+      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
   </p>
 </div>
 
