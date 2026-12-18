@@ -6,7 +6,7 @@
   <h1>Hi 👋, I'm Md Naimur Rahman</h1>
 
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FACC15&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+MongoDB;I+build+and+ship+real+products" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+MongoDB;I+build+and+ship+real+products" alt="Typing SVG" />
   </p>
 
   <p>
@@ -49,18 +49,15 @@ const developer = {
 
 ## 🛠️ Tech Stack & Ecosystem
 
-<div align="center">
-
 | Domain | Technologies & Tools |
 | :--- | :--- |
-| **Core & Languages** | <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css" /> |
-| **Backend & Databases** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" /> |
-| **State, Validation & Auth** | ![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white) ![Better Auth](https://img.shields.io/badge/Better_Auth-000000?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white) ![IndexedDB](https://img.shields.io/badge/IndexedDB-FFCA28?style=flat-square) |
-| **UI, Media & Editor** | ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white) ![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square) ![Lucide](https://img.shields.io/badge/Lucide-F56565?style=flat-square) ![Monaco Editor](https://img.shields.io/badge/Monaco_Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white) |
-| **APIs, Publishing & Video** | ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white) ![VS Code API](https://img.shields.io/badge/VS_Code_API-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Remotion](https://img.shields.io/badge/Remotion-0B84F3?style=flat-square) ![Nodemailer](https://img.shields.io/badge/Nodemailer-22B573?style=flat-square) ![Web Push](https://img.shields.io/badge/Web_Push-4285F4?style=flat-square) |
-| **DevOps, Cloud & Tools** | <img src="https://skillicons.dev/icons?i=vercel,github,githubactions,vscode,git" /> ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white) |
-
-</div>
+| **Core & Languages** | <img height="44" src="https://cdn.simpleicons.org/nextdotjs/94A3B8" alt="Next.js" title="Next.js" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/react" alt="React" title="React" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/typescript" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/javascript" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/tailwindcss" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/html5" alt="HTML5" title="HTML5" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/css" alt="CSS3" title="CSS3" /> |
+| **Backend & Databases** | <img height="44" src="https://cdn.simpleicons.org/nodedotjs" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/express/94A3B8" alt="Express" title="Express" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/mongodb" alt="MongoDB" title="MongoDB" /> |
+| **State, Validation & Auth** | <img height="44" src="https://cdn.simpleicons.org/reactquery" alt="TanStack Query" title="TanStack Query" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/zod" alt="Zod" title="Zod" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/betterauth/94A3B8" alt="Better Auth" title="Better Auth" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/jsonwebtokens/94A3B8" alt="JWT" title="JWT" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/socketdotio/94A3B8" alt="Socket.io" title="Socket.io" /> |
+| **UI, Media & Editor** | <img height="44" src="https://cdn.simpleicons.org/framer/94A3B8" alt="Framer Motion" title="Framer Motion" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/lucide" alt="Lucide" title="Lucide" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="Monaco Editor" title="Monaco Editor" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/pwa" alt="PWA" title="PWA" /> |
+| **APIs, Publishing & Video** | <img height="44" src="https://cdn.simpleicons.org/npm" alt="npm" title="npm" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" /> |
+| **DevOps, Cloud & Tools** | <img height="44" src="https://cdn.simpleicons.org/vercel/94A3B8" alt="Vercel" title="Vercel" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/render" alt="Render" title="Render" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/githubactions" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.simpleicons.org/git" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;&nbsp;<img height="44" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" /> |
+| <img width="200" height="1" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/1x1.png" /> | <img width="620" height="1" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/1x1.png" /> |
 
 ---
 
@@ -88,6 +85,5 @@ const developer = {
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Naimur131251&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   <br /><br />
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Naimur131251&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naimur131251&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
